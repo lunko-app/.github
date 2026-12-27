@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: A security hole
+    url: https://github.com/lunko-app/.github/blob/main/SECURITY.md
+    about: Please write to us privately first.

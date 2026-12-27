@@ -1,0 +1,20 @@
+name: Something does not work
+description: Tell us what happened. Please leave out real names, keys and recovery words.
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What did you do, and what came out?
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect?
+  - type: input
+    id: version
+    attributes:
+      label: Version or commit, and your system
+      placeholder: "1.4.0, Solana Seeker"
+    validations:
+      required: true

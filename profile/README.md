@@ -12,20 +12,34 @@ the parts that others can check.
 
 ## What we make
 
-| Product | What it is | Where it stands |
-|---|---|---|
-| **[LUNKO AI](https://lunko.ai)** | Claude, GPT, Gemini, Grok and local models in one app. You write with the real words, the AI gets labels, and you read the answer with everything back in place. | In development, for Windows first. [Be among the first to try it](https://lunko.ai/early/) |
-| **[LUNKO Messenger](https://github.com/lunko-app/lunko)** | A private messenger with money on Solana. Messages are encrypted on your device, and the keys to your money stay in your wallet. | In the Solana dApp Store since 12 December 2026 |
-| **LUNKO Core** | The engine under LUNKO AI, written in Rust. It checks every AI action before it runs. | In development, not open |
+**[LUNKO AI](https://lunko.ai)** · in development, for Windows first<br>
+Claude, GPT, Gemini, Grok and local models in one app. You write with the real words, the AI gets labels, and you read
+the answer with everything back in place. [Be among the first to try it](https://lunko.ai/early/)
+
+**[LUNKO Messenger](https://github.com/lunko-app/lunko)** · in the Solana dApp Store since 12 December 2026<br>
+A private messenger with money on Solana. Messages are encrypted on your device, and the keys to your money stay in your
+wallet.
+
+**LUNKO Core** · in development, not open<br>
+The engine under LUNKO AI, written in Rust. It checks every AI action before it runs.
 
 ## Open source
 
-| Repository | What it does | Try it |
-|---|---|---|
-| **[lunko](https://github.com/lunko-app/lunko)** | The whole messenger: the Android app and its servers | Install it from the [latest release](https://github.com/lunko-app/lunko/releases/latest) |
-| **[lunko-route-proof](https://github.com/lunko-app/lunko-route-proof)** | Asks BNB Smart Chain through the Nym network whether a payment arrived, and checks from outside that nothing went past it | `.\prove` on Windows |
-| **[open-measures](https://github.com/lunko-app/open-measures)** | Which open model reads Ukrainian business papers right, and does an AI agent stop when its permission ends | `python measure.py papers --out results` |
-| **[pq-vault](https://github.com/lunko-app/pq-vault)** | A practice vault on Solana devnet, where a payout needs a second, post-quantum signature. Practice money only | [The run on devnet](https://github.com/lunko-app/pq-vault#on-devnet) |
+**[lunko](https://github.com/lunko-app/lunko)**<br>
+The whole messenger: the Android app and its servers. Install it from the
+[latest release](https://github.com/lunko-app/lunko/releases/latest).
+
+**[lunko-route-proof](https://github.com/lunko-app/lunko-route-proof)**<br>
+Asks BNB Smart Chain through the Nym network whether a payment arrived, and checks from outside that nothing went past
+it. Run `.\prove` on Windows.
+
+**[open-measures](https://github.com/lunko-app/open-measures)**<br>
+Which open model reads Ukrainian business papers right, and does an AI agent stop when its permission ends?
+[Repeat it](https://github.com/lunko-app/open-measures#repeat-it) with one command.
+
+**[pq-vault](https://github.com/lunko-app/pq-vault)**<br>
+A practice vault on Solana devnet, where a payout needs a second, post-quantum signature. Practice money only. See
+[the run on devnet](https://github.com/lunko-app/pq-vault#on-devnet).
 
 The code of all four is under the Apache License 2.0. The code of LUNKO AI and LUNKO Core is closed today.
 
